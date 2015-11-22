@@ -9,6 +9,7 @@ The CRExplorer uses data from Web of Science (Thomson Reuters) as input. Publica
 ## Example
 
 
+
 Figure 1, for example, shows three pronounced peaks during the 19th century, and a few smaller ones during the first half of the 20th century. We first downloaded from the Web of Science 1,413 publications containing “carbon dioxide” and “climate” as title words. These papers contain 35,679 references to publications published during 133 years. The graph produced by the CRExplorer shows three distinct peaks in 1861, 1896, and 1899, respectively.
 
 These three peaks go back to the following publications:
