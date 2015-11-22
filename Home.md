@@ -8,7 +8,9 @@ The CRExplorer uses data from Web of Science (Thomson Reuters) as input. Publica
 
 ## Example
 
+![](https://github.com/andreas-thor/cre/blob/master/doc/Fig1.png)
 
+_Figure 1: Three citation classics of “climate change” appearing as peaks in the spectrogram_
 
 Figure 1, for example, shows three pronounced peaks during the 19th century, and a few smaller ones during the first half of the 20th century. We first downloaded from the Web of Science 1,413 publications containing “carbon dioxide” and “climate” as title words. These papers contain 35,679 references to publications published during 133 years. The graph produced by the CRExplorer shows three distinct peaks in 1861, 1896, and 1899, respectively.
 
@@ -19,3 +21,41 @@ These three peaks go back to the following publications:
 * Chamberlin’s (1899) study, entitled “An attempt to frame a working hypothesis of the cause of glacial periods on an atmospheric basis,” argued that the glacial periods could result from changes in the concentration of atmospheric carbon dioxide.
 
 In sum, the discovery of the earth’s greenhouse effect and the role of carbon dioxide and water vapor as greenhouse gases are no recent findings but date back to the second half of the nineteenth century.
+
+## System requirements
+
+Your computer system will likely refuse to run the program due to security reasons. If so, you have to put the URL http://www1.hft-leipzig.de in the list of exceptions in your Java configuration. Please follow the official Java instructions on [How can I configure the Exception Site List?](https://www.java.com/en/download/faq/exception_sitelist.xml). This has to be done only once.
+
+Authors/Inventors
+
+Andreas Thor
+University of Applied Sciences for Telecommunications Leipzig
+Gustav-Freytag-Str. 43-45,
+04277 Leipzig, Germany.
+Email: thor@hft-leipzig.de
+
+Werner Marx
+Max Planck Institute for Solid State Research
+Information Service
+Heisenbergstrasse 1,
+70506 Stuttgart, Germany.
+Email: w.marx@fkf.mpg.de
+
+Loet Leydesdorff
+Amsterdam School of Communication Research (ASCoR),
+University of Amsterdam,
+P.O. Box 15793
+1001 NG Amsterdam, The Netherlands.
+Email: loet@leydesdorff.net 
+
+Lutz Bornmann
+Division for Science and Innovation Studies
+Administrative Headquarters of the Max Planck Society
+Hofgartenstr. 8,
+80539 Munich, Germany.
+Email: bornmann@gv.mpg.de
+
+Links
+
+CRExplorer program and papers
+
