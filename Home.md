@@ -28,32 +28,32 @@ Your computer system will likely refuse to run the program due to security reaso
 
 ## Authors/Inventors
 
-Andreas Thor
-University of Applied Sciences for Telecommunications Leipzig
-Gustav-Freytag-Str. 43-45,
-04277 Leipzig, Germany.
-Email: thor@hft-leipzig.de
+Andreas Thor  
+University of Applied Sciences for Telecommunications Leipzig   
+Gustav-Freytag-Str. 43-45,  
+04277 Leipzig, Germany.  
+Email: thor@hft-leipzig.de  
 
-Werner Marx
-Max Planck Institute for Solid State Research
-Information Service
-Heisenbergstrasse 1,
-70506 Stuttgart, Germany.
-Email: w.marx@fkf.mpg.de
+Werner Marx  
+Max Planck Institute for Solid State Research  
+Information Service  
+Heisenbergstrasse 1,  
+70506 Stuttgart, Germany.  
+Email: w.marx@fkf.mpg.de  
 
-Loet Leydesdorff
-Amsterdam School of Communication Research (ASCoR),
-University of Amsterdam,
-P.O. Box 15793
-1001 NG Amsterdam, The Netherlands.
-Email: loet@leydesdorff.net 
+Loet Leydesdorff  
+Amsterdam School of Communication Research (ASCoR),  
+University of Amsterdam,  
+P.O. Box 15793  
+1001 NG Amsterdam, The Netherlands.  
+Email: loet@leydesdorff.net   
 
-Lutz Bornmann
-Division for Science and Innovation Studies
-Administrative Headquarters of the Max Planck Society
-Hofgartenstr. 8,
-80539 Munich, Germany.
-Email: bornmann@gv.mpg.de
+Lutz Bornmann  
+Division for Science and Innovation Studies  
+Administrative Headquarters of the Max Planck Society  
+Hofgartenstr. 8,  
+80539 Munich, Germany.  
+Email: bornmann@gv.mpg.de  
 
 ## Links
 
