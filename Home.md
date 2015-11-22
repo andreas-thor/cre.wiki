@@ -26,7 +26,7 @@ In sum, the discovery of the earth’s greenhouse effect and the role of carbon 
 
 Your computer system will likely refuse to run the program due to security reasons. If so, you have to put the URL http://www1.hft-leipzig.de in the list of exceptions in your Java configuration. Please follow the official Java instructions on [How can I configure the Exception Site List?](https://www.java.com/en/download/faq/exception_sitelist.xml). This has to be done only once.
 
-Authors/Inventors
+## Authors/Inventors
 
 Andreas Thor
 University of Applied Sciences for Telecommunications Leipzig
@@ -55,7 +55,7 @@ Hofgartenstr. 8,
 80539 Munich, Germany.
 Email: bornmann@gv.mpg.de
 
-Links
+## Links
 
 CRExplorer program and papers
 
