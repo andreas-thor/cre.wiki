@@ -61,5 +61,6 @@ Email: bornmann@gv.mpg.de
 
 ## Links
 
-CRExplorer program and papers
+* [GitHub project](https://github.com/andreas-thor/cre/)
+
 
