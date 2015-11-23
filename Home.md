@@ -26,9 +26,9 @@ In sum, the discovery of the earth’s greenhouse effect and the role of carbon 
 
 CRExplorer requires a system with Java 7 support. There are two options to run CRExplorer.
 
-1. Java Web Start: Click the CRExplorer Start link to launch CRExplorer directly from this web page.  Your computer system will likely refuse to run the program due to security reasons. If so, you have to put the URL http://www1.hft-leipzig.de in the list of exceptions in your Java configuration. Please follow the official Java instructions on [How can I configure the Exception Site List?](https://www.java.com/en/download/faq/exception_sitelist.xml). This has to be done only once.
+1. Java Web Start: Click the [CRExplorer Start link](http://www1.hft-leipzig.de/thor/citationtest/CitedReferencesExplorer.jnlp) to launch CRExplorer directly from this web page. If you start CRExplorer for the first time your computer system will likely refuse to run the program due to security reasons. If so, you have to put the URL http://www1.hft-leipzig.de in the list of exceptions in your Java configuration. Please follow the official Java instructions on [How can I configure the Exception Site List?](https://www.java.com/en/download/faq/exception_sitelist.xml). This has to be done only once.
 
-2. Download: You can download a runnable JAR file. On most systems a double click on the JAR file will start CRExplorer. If you want to run the JAR file from command line please refer to the official Java documentation on [Running JAR-Packaged Software](https://docs.oracle.com/javase/tutorial/deployment/jar/run.html).
+2. Download: You can [download a runnable JAR file](http://www1.hft-leipzig.de/thor/citationtest/CitedReferencesExplorerFull.jar). On most systems a double click on the JAR file will start CRExplorer. If you want to run the JAR file from command line please refer to the official Java documentation on [Running JAR-Packaged Software](https://docs.oracle.com/javase/tutorial/deployment/jar/run.html). Here you can also set the heap space size if you are processing large files.
 
 ## Authors/Inventors
 
