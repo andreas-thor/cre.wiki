@@ -22,7 +22,7 @@ These three peaks go back to the following publications:
 
 In sum, the discovery of the earth’s greenhouse effect and the role of carbon dioxide and water vapor as greenhouse gases are no recent findings but date back to the second half of the nineteenth century.
 
-## System requirements
+## Running CRExplorer & system requirements
 
 CRExplorer requires a system with Java 7 support. There are two options to run CRExplorer.
 
